@@ -10,8 +10,8 @@ A small Spring Boot app that demonstrates form-based login with Spring Security,
 - Public vs. authenticated endpoints
 
 ## Tech stack
-- Java [your version]
-- Spring Boot [your version]
+- Java 17
+- Spring Boot 4.2.0
 - Spring Web, Spring Security
 - Maven
 
